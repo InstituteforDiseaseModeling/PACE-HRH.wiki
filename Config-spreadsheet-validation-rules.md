@@ -67,10 +67,14 @@ Should not be ‘–’ if StartingRateInPop (Column O) contains value.
 Error (red)
 
 ## Column S: AnnualDeltaRatio
-### Expected behavior
+### Expected behavior 1
 Should not be empty if StartingRateInPop (Column O) contains value.
 ### Report
 Error (red)
+### Expected behavior 2
+Typically within 1.0 +/- 2%. Large value compounded over long time horizon produces questionable predictions.
+### Report
+Info (blue); print out all rows with AnnualDeltaRatio > 1.02 or AnnualDeltaRatio <0.98 for the user to review and confirm.
 
 ## Column V: MinsPerContact
 ### Expected behavior
