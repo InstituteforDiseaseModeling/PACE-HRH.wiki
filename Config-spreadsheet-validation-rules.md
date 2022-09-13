@@ -1,0 +1,106 @@
+# Sheet – PopValues
+## Column G: InitValue
+### Expected behaviors
+Should not be empty.
+### Report
+Error (red) 
+
+## Column H: ChangeRate
+### Expected behaviors
+Should not be empty.
+### Report
+Error (red)
+_____________________________________________________________________________________________
+# Sheet – SeasonalityCurves
+## Column B: Malnutrition
+### Expected behaviors 
+Column sums 1.
+### Report
+Error (red)
+
+## Column C: TB
+### Expected behaviors
+Column sums 1.
+### Report
+Error (red)
+
+## Column D: Births
+### Expected behaviors
+Column sums 1.
+### Report
+Error (red)
+
+## Column E: Malaria
+### Expected behaviors
+Column sums 1.
+### Report
+Error (red)
+
+## Column F: Diarrhea
+### Expected behaviors
+Column sums 1.
+### Report
+Error (red)
+_____________________________________________________________________________________________
+# Sheet – StochasticParameters
+## Column B: p
+### Expected behaviors
+Typically less than 0.25, value too large may introduce excessive randomness to the parameters
+### Report
+Info (blue); print out all rows with p>=0.25 for the user to review and confirm.
+_____________________________________________________________________________________________
+# Sheet – TaskValues_ref
+## Column E: Indicator
+### Expected behavior
+Should not be empty if StartingRateInPop (Column O) contains value.
+### Report
+Error (red)
+
+## Column J: RelevantPop
+### Expected behavior 1
+Should not be empty.
+### Report
+Error (red)
+### Expected behavior 2
+Should not be ‘–’ if StartingRateInPop (Column O) contains value.
+### Report
+Error (red)
+
+## Column S: AnnualDeltaRatio
+### Expected behavior
+Should not be empty if StartingRateInPop (Column O) contains value.
+### Report
+Error (red)
+
+## Column V: MinsPerContact
+### Expected behavior
+Should not be empty if StartingRateInPop (Column O) contains value.
+### Report
+Error (red)
+
+## Column T & U: NumContactsPerUnit & NumContactsAnnual
+### Expected behavior 1
+NumContactsPerUnit and NumContactsAnnual should not both contain value.
+### Report
+Error (red)
+### Expected behavior 2
+If StartingRateInPop (Column O) contains value, NumContactsPerUnit and NumContactsAnnual should not both be empty.
+### Report
+Error (red)
+
+## Column Z:  References/Notes
+### Expected behavior
+Should not be empty, if StartingRateInPop (Column O) is empty. 
+### Report
+Error (red)
+
+## Column Q: RateMultiplier
+### Report
+Info (blue); print out all rows with values in RateMultiplier for the user to review and confirm.
+
+
+
+
+
+
+
