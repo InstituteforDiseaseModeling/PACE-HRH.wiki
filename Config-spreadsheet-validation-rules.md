@@ -86,7 +86,7 @@ Error (red)
 ### Expected behavior 1
 NumContactsPerUnit and NumContactsAnnual should not both contain value.
 ### Report
-Error (red)
+Warning (yellow)
 ### Expected behavior 2
 If StartingRateInPop (Column O) contains value, NumContactsPerUnit and NumContactsAnnual should not both be empty.
 ### Report
@@ -96,7 +96,7 @@ Error (red)
 ### Expected behavior
 Should not be empty, if StartingRateInPop (Column O) is empty. 
 ### Report
-Error (red)
+Warning (yellow)
 
 ## Column Q: RateMultiplier
 ### Report
