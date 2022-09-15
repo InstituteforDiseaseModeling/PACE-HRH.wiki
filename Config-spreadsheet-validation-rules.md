@@ -6,10 +6,14 @@ Should not be empty.
 Error (red) 
 
 ## Column H: ChangeRate
-### Expected behaviors
+### Expected behavior 1
 Should not be empty.
 ### Report
 Error (red)
+### Expected behavior 2
+Typically within 1.0 +/- 2%. Large value compounded over long time horizon produces questionable predictions.
+### Report
+Info (blue); print out all rows with ChangeRate > 1.02 or ChangeRate <0.98 for the user to review and confirm.
 _____________________________________________________________________________________________
 # Sheet – SeasonalityCurves
 ## Column B: Malnutrition
